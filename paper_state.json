@@ -2,9 +2,9 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 5849.501157179392,
-  "equity": 9817.1913,
-  "realized_pnl": -228.33633856060672,
+  "cash": 7733.854862227448,
+  "equity": 9667.9314,
+  "realized_pnl": -310.36781427255033,
   "positions": [
     {
       "id": "1795821058566ETH-USDT",
@@ -19,9 +19,11 @@
       "stop": 1687.8614892857145,
       "take": 1600.1378464285717,
       "fill_type": "SIMULATED",
-      "mark": 1612.53,
-      "unrealized_pnl": 50.4401
-    },
+      "mark": 1673.71,
+      "unrealized_pnl": -21.7008
+    }
+  ],
+  "trades": [
     {
       "id": "1795949391667BTC-USDT",
       "symbol": "BTC-USDT",
@@ -36,10 +38,13 @@
       "take": 56979.44275,
       "fill_type": "SIMULATED",
       "mark": 58410.5,
-      "unrealized_pnl": -4.9125
-    }
-  ],
-  "trades": [
+      "unrealized_pnl": -4.9125,
+      "exit": 60700.1349,
+      "exit_time": "2026-11-29T18:55:26+00:00",
+      "exit_fee": 2.0424453695823614,
+      "net_pnl": -82.0315,
+      "reason": "STOP"
+    },
     {
       "id": "1795667478105XRP-USDT",
       "symbol": "XRP-USDT",
@@ -1954,6 +1959,14 @@
   ],
   "events": [
     {
+      "time": "2026-11-29T18:55:26+00:00",
+      "message": "Cycle completed; equity 9667.9314"
+    },
+    {
+      "time": "2026-11-29T18:55:26+00:00",
+      "message": "SIM CLOSE SHORT BTC-USDT STOP PNL -82.03"
+    },
+    {
       "time": "2026-11-29T10:49:51+00:00",
       "message": "Cycle completed; equity 9817.1913"
     },
@@ -2264,14 +2277,6 @@
     {
       "time": "2026-11-18T01:51:50+00:00",
       "message": "SIM OPEN LONG SOL-USDT notional 1932.08"
-    },
-    {
-      "time": "2026-11-18T01:51:50+00:00",
-      "message": "SIM OPEN LONG NEAR-USDT notional 1419.58"
-    },
-    {
-      "time": "2026-11-18T01:51:49+00:00",
-      "message": "SIM CLOSE SHORT SOL-USDT STOP PNL -90.71"
     }
   ],
   "equity_curve": [
@@ -3138,14 +3143,18 @@
     {
       "time": "2026-11-29T10:49:51+00:00",
       "equity": 9817.1913
+    },
+    {
+      "time": "2026-11-29T18:55:26+00:00",
+      "equity": 9667.9314
     }
   ],
-  "last_run": "2026-11-29T10:49:51+00:00",
-  "last_market_data": "2026-11-29T10:49:51+00:00",
+  "last_run": "2026-11-29T18:55:26+00:00",
+  "last_market_data": "2026-11-29T18:55:26+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-11-29",
   "day_start_equity": 9783.8165,
   "halted": false,
-  "run_count": 216
+  "run_count": 217
 }
