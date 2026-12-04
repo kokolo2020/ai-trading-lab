@@ -2,25 +2,64 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 5328.529009227832,
-  "equity": 9652.2691,
-  "realized_pnl": -377.8439274334162,
+  "cash": 8067.634594586566,
+  "equity": 10126.9729,
+  "realized_pnl": 132.13052060537996,
   "positions": [
     {
-      "id": "1796298989889BTC-USDT",
+      "id": "1796426760021XRP-USDT",
+      "symbol": "XRP-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 1442.818417241015,
+      "entry": 0.7128434,
+      "entry_time": "2026-12-04T23:26:00+00:00",
+      "margin": 1028.5035861287038,
+      "entry_fee": 1.0285035861287037,
+      "stop": 0.7479556857142857,
+      "take": 0.6426188285714286,
+      "fill_type": "SIMULATED",
+      "mark": 0.7132,
+      "unrealized_pnl": -2.572
+    },
+    {
+      "id": "1796426760021BTC-USDT",
       "symbol": "BTC-USDT",
       "side": "SHORT",
       "direction": -1,
-      "qty": 0.028738950843472576,
-      "entry": 52553.80995,
-      "entry_time": "2026-12-03T11:56:29+00:00",
-      "margin": 1510.34136079025,
-      "entry_fee": 1.51034136079025,
-      "stop": 54242.32280714286,
-      "take": 49176.78423571429,
+      "qty": 0.022935217833903863,
+      "entry": 45080.448500000006,
+      "entry_time": "2026-12-04T23:26:00+00:00",
+      "margin": 1033.9299063975848,
+      "entry_fee": 1.0339299063975849,
+      "stop": 47289.30707142858,
+      "take": 40662.73135714286,
       "fill_type": "SIMULATED",
-      "mark": 51019.0,
-      "unrealized_pnl": 41.1323
+      "mark": 45103.0,
+      "unrealized_pnl": -2.5856
+    }
+  ],
+  "trades": [
+    {
+      "id": "1796369852393DOT-USDT",
+      "symbol": "DOT-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 1842.3899835841328,
+      "entry": 0.60879545,
+      "entry_time": "2026-12-04T07:37:32+00:00",
+      "margin": 1121.6386391315948,
+      "entry_fee": 1.121638639131595,
+      "stop": 0.6349025928571429,
+      "take": 0.5565811642857144,
+      "fill_type": "SIMULATED",
+      "mark": 0.589,
+      "unrealized_pnl": 34.2641,
+      "exit": 0.5056527,
+      "exit_time": "2026-12-04T23:25:57+00:00",
+      "exit_fee": 0.9316094696522723,
+      "net_pnl": 187.9759,
+      "reason": "TARGET"
     },
     {
       "id": "1796298989889ETH-USDT",
@@ -36,26 +75,34 @@
       "take": 1432.4494164285716,
       "fill_type": "SIMULATED",
       "mark": 1560.04,
-      "unrealized_pnl": -45.2834
+      "unrealized_pnl": -45.2834,
+      "exit": 1416.40785,
+      "exit_time": "2026-12-04T23:25:57+00:00",
+      "exit_fee": 1.542832161216156,
+      "net_pnl": 111.3254,
+      "reason": "TARGET"
     },
     {
-      "id": "1796369852393DOT-USDT",
-      "symbol": "DOT-USDT",
+      "id": "1796298989889BTC-USDT",
+      "symbol": "BTC-USDT",
       "side": "SHORT",
       "direction": -1,
-      "qty": 1842.3899835841328,
-      "entry": 0.60879545,
-      "entry_time": "2026-12-04T07:37:32+00:00",
-      "margin": 1121.6386391315948,
-      "entry_fee": 1.121638639131595,
-      "stop": 0.6349025928571429,
-      "take": 0.5565811642857144,
+      "qty": 0.028738950843472576,
+      "entry": 52553.80995,
+      "entry_time": "2026-12-03T11:56:29+00:00",
+      "margin": 1510.34136079025,
+      "entry_fee": 1.51034136079025,
+      "stop": 54242.32280714286,
+      "take": 49176.78423571429,
       "fill_type": "SIMULATED",
-      "mark": 0.589,
-      "unrealized_pnl": 34.2641
-    }
-  ],
-  "trades": [
+      "mark": 51019.0,
+      "unrealized_pnl": 41.1323,
+      "exit": 45125.551499999994,
+      "exit_time": "2026-12-04T23:25:57+00:00",
+      "exit_fee": 1.2968610063430899,
+      "net_pnl": 210.6732,
+      "reason": "TARGET"
+    },
     {
       "id": "1796298989889SOL-USDT",
       "symbol": "SOL-USDT",
@@ -2096,6 +2143,30 @@
   ],
   "events": [
     {
+      "time": "2026-12-04T23:26:00+00:00",
+      "message": "Cycle completed; equity 10126.9729"
+    },
+    {
+      "time": "2026-12-04T23:26:00+00:00",
+      "message": "SIM OPEN SHORT BTC-USDT notional 1033.93"
+    },
+    {
+      "time": "2026-12-04T23:26:00+00:00",
+      "message": "SIM OPEN SHORT XRP-USDT notional 1028.5"
+    },
+    {
+      "time": "2026-12-04T23:25:57+00:00",
+      "message": "SIM CLOSE SHORT DOT-USDT TARGET PNL 187.98"
+    },
+    {
+      "time": "2026-12-04T23:25:57+00:00",
+      "message": "SIM CLOSE SHORT ETH-USDT TARGET PNL 111.33"
+    },
+    {
+      "time": "2026-12-04T23:25:57+00:00",
+      "message": "SIM CLOSE SHORT BTC-USDT TARGET PNL 210.67"
+    },
+    {
       "time": "2026-12-04T16:24:36+00:00",
       "message": "Cycle completed; equity 9652.2691"
     },
@@ -2390,30 +2461,6 @@
     {
       "time": "2026-11-20T20:59:32+00:00",
       "message": "SIM OPEN SHORT SUI-USDT notional 1571.36"
-    },
-    {
-      "time": "2026-11-20T20:59:32+00:00",
-      "message": "SIM OPEN SHORT BNB-USDT notional 2010.46"
-    },
-    {
-      "time": "2026-11-20T20:59:32+00:00",
-      "message": "SIM OPEN SHORT ETH-USDT notional 1652.08"
-    },
-    {
-      "time": "2026-11-20T20:59:31+00:00",
-      "message": "SIM CLOSE SHORT SOL-USDT TARGET PNL 98.85"
-    },
-    {
-      "time": "2026-11-20T20:59:31+00:00",
-      "message": "SIM CLOSE SHORT LTC-USDT TARGET PNL 82.72"
-    },
-    {
-      "time": "2026-11-20T20:59:31+00:00",
-      "message": "SIM CLOSE SHORT NEAR-USDT TARGET PNL 95.65"
-    },
-    {
-      "time": "2026-11-20T12:58:30+00:00",
-      "message": "Cycle completed; equity 9761.3517"
     }
   ],
   "equity_curve": [
@@ -3316,14 +3363,18 @@
     {
       "time": "2026-12-04T16:24:36+00:00",
       "equity": 9652.2691
+    },
+    {
+      "time": "2026-12-04T23:26:00+00:00",
+      "equity": 10126.9729
     }
   ],
-  "last_run": "2026-12-04T16:24:36+00:00",
-  "last_market_data": "2026-12-04T16:24:35+00:00",
+  "last_run": "2026-12-04T23:26:00+00:00",
+  "last_market_data": "2026-12-04T23:25:57+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-04",
   "day_start_equity": 9693.4713,
   "halted": false,
-  "run_count": 225
+  "run_count": 226
 }
