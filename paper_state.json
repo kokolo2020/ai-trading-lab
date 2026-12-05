@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 8067.634594586566,
-  "equity": 10126.9729,
+  "equity": 10106.5997,
   "realized_pnl": 132.13052060537996,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.7479556857142857,
       "take": 0.6426188285714286,
       "fill_type": "SIMULATED",
-      "mark": 0.7132,
-      "unrealized_pnl": -2.572
+      "mark": 0.73421,
+      "unrealized_pnl": -32.916
     },
     {
       "id": "1796426760021BTC-USDT",
@@ -35,8 +35,8 @@
       "stop": 47289.30707142858,
       "take": 40662.73135714286,
       "fill_type": "SIMULATED",
-      "mark": 45103.0,
-      "unrealized_pnl": -2.5856
+      "mark": 44668.7,
+      "unrealized_pnl": 7.3851
     }
   ],
   "trades": [
@@ -2143,6 +2143,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-05T04:38:13+00:00",
+      "message": "Cycle completed; equity 10106.5997"
+    },
+    {
       "time": "2026-12-04T23:26:00+00:00",
       "message": "Cycle completed; equity 10126.9729"
     },
@@ -2457,10 +2461,6 @@
     {
       "time": "2026-11-20T20:59:32+00:00",
       "message": "Cycle completed; equity 10039.2078"
-    },
-    {
-      "time": "2026-11-20T20:59:32+00:00",
-      "message": "SIM OPEN SHORT SUI-USDT notional 1571.36"
     }
   ],
   "equity_curve": [
@@ -3367,14 +3367,18 @@
     {
       "time": "2026-12-04T23:26:00+00:00",
       "equity": 10126.9729
+    },
+    {
+      "time": "2026-12-05T04:38:13+00:00",
+      "equity": 10106.5997
     }
   ],
-  "last_run": "2026-12-04T23:26:00+00:00",
-  "last_market_data": "2026-12-04T23:25:57+00:00",
+  "last_run": "2026-12-05T04:38:13+00:00",
+  "last_market_data": "2026-12-05T04:38:11+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-04",
-  "day_start_equity": 9693.4713,
+  "day": "2026-12-05",
+  "day_start_equity": 10126.9729,
   "halted": false,
-  "run_count": 226
+  "run_count": 227
 }
