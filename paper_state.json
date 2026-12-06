@@ -2,9 +2,9 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 4964.9558013254355,
-  "equity": 9999.0496,
-  "realized_pnl": 7.545539909418025,
+  "cash": 7069.509776071332,
+  "equity": 10141.0126,
+  "realized_pnl": 108.28656351531428,
   "positions": [
     {
       "id": "1796426760021BTC-USDT",
@@ -19,24 +19,8 @@
       "stop": 47289.30707142858,
       "take": 40662.73135714286,
       "fill_type": "SIMULATED",
-      "mark": 44924.6,
-      "unrealized_pnl": 1.5101
-    },
-    {
-      "id": "1796554560227DOGE-USDT",
-      "symbol": "DOGE-USDT",
-      "side": "LONG",
-      "direction": 1,
-      "qty": 42761.5031979629,
-      "entry": 0.046813394999999994,
-      "entry_time": "2026-12-06T10:56:00+00:00",
-      "margin": 2001.8111400000003,
-      "entry_fee": 2.0018111400000005,
-      "stop": 0.04566103785714285,
-      "take": 0.049118109285714286,
-      "fill_type": "SIMULATED",
-      "mark": 0.04679,
-      "unrealized_pnl": -5.003
+      "mark": 46188.2,
+      "unrealized_pnl": -27.4998
     },
     {
       "id": "1796554560227BNB-USDT",
@@ -51,11 +35,32 @@
       "stop": 434.92141721428567,
       "take": 463.61256007142856,
       "fill_type": "SIMULATED",
-      "mark": 444.263,
-      "unrealized_pnl": -5.003
+      "mark": 458.761,
+      "unrealized_pnl": 60.2258
     }
   ],
   "trades": [
+    {
+      "id": "1796554560227DOGE-USDT",
+      "symbol": "DOGE-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 42761.5031979629,
+      "entry": 0.046813394999999994,
+      "entry_time": "2026-12-06T10:56:00+00:00",
+      "margin": 2001.8111400000003,
+      "entry_fee": 2.0018111400000005,
+      "stop": 0.04566103785714285,
+      "take": 0.049118109285714286,
+      "fill_type": "SIMULATED",
+      "mark": 0.04679,
+      "unrealized_pnl": -5.003,
+      "exit": 0.049265355000000004,
+      "exit_time": "2026-12-06T19:05:14+00:00",
+      "exit_fee": 2.1066606353812776,
+      "net_pnl": 100.741,
+      "reason": "TARGET"
+    },
     {
       "id": "1796478347509SUI-USDT",
       "symbol": "SUI-USDT",
@@ -2201,6 +2206,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-06T19:05:15+00:00",
+      "message": "Cycle completed; equity 10141.0126"
+    },
+    {
+      "time": "2026-12-06T19:05:14+00:00",
+      "message": "SIM CLOSE LONG DOGE-USDT TARGET PNL 100.74"
+    },
+    {
       "time": "2026-12-06T10:56:00+00:00",
       "message": "Cycle completed; equity 9999.0496"
     },
@@ -2511,14 +2524,6 @@
     {
       "time": "2026-11-22T17:26:14+00:00",
       "message": "SIM CLOSE SHORT SUI-USDT STOP PNL -63.05"
-    },
-    {
-      "time": "2026-11-22T09:46:44+00:00",
-      "message": "Cycle completed; equity 9861.5815"
-    },
-    {
-      "time": "2026-11-22T02:10:19+00:00",
-      "message": "Cycle completed; equity 9886.3739"
     }
   ],
   "equity_curve": [
@@ -3445,14 +3450,18 @@
     {
       "time": "2026-12-06T10:56:00+00:00",
       "equity": 9999.0496
+    },
+    {
+      "time": "2026-12-06T19:05:15+00:00",
+      "equity": 10141.0126
     }
   ],
-  "last_run": "2026-12-06T10:56:00+00:00",
-  "last_market_data": "2026-12-06T10:55:58+00:00",
+  "last_run": "2026-12-06T19:05:15+00:00",
+  "last_market_data": "2026-12-06T19:05:14+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-06",
   "day_start_equity": 10063.8472,
   "halted": false,
-  "run_count": 231
+  "run_count": 232
 }
