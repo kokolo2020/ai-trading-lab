@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 7251.969919591979,
-  "equity": 10063.8472,
+  "equity": 10063.2477,
   "realized_pnl": 132.13052060537996,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.7479556857142857,
       "take": 0.6426188285714286,
       "fill_type": "SIMULATED",
-      "mark": 0.74236,
-      "unrealized_pnl": -44.6867
+      "mark": 0.74409,
+      "unrealized_pnl": -47.1853
     },
     {
       "id": "1796426760021BTC-USDT",
@@ -35,8 +35,8 @@
       "stop": 47289.30707142858,
       "take": 40662.73135714286,
       "fill_type": "SIMULATED",
-      "mark": 43825.6,
-      "unrealized_pnl": 26.7411
+      "mark": 43782.7,
+      "unrealized_pnl": 27.726
     },
     {
       "id": "1796478347509SUI-USDT",
@@ -51,8 +51,8 @@
       "stop": 0.5687736285714285,
       "take": 0.46844934285714296,
       "fill_type": "SIMULATED",
-      "mark": 0.5673,
-      "unrealized_pnl": -50.3378
+      "mark": 0.5667,
+      "unrealized_pnl": -49.4236
     }
   ],
   "trades": [
@@ -2159,6 +2159,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-06T02:42:47+00:00",
+      "message": "Cycle completed; equity 10063.2477"
+    },
+    {
       "time": "2026-12-05T21:34:14+00:00",
       "message": "Cycle completed; equity 10063.8472"
     },
@@ -2473,10 +2477,6 @@
     {
       "time": "2026-11-21T16:57:39+00:00",
       "message": "SIM CLOSE SHORT BNB-USDT STOP PNL -56.34"
-    },
-    {
-      "time": "2026-11-21T16:57:39+00:00",
-      "message": "SIM CLOSE SHORT ETH-USDT STOP PNL -89.81"
     }
   ],
   "equity_curve": [
@@ -3395,14 +3395,18 @@
     {
       "time": "2026-12-05T21:34:14+00:00",
       "equity": 10063.8472
+    },
+    {
+      "time": "2026-12-06T02:42:47+00:00",
+      "equity": 10063.2477
     }
   ],
-  "last_run": "2026-12-05T21:34:14+00:00",
-  "last_market_data": "2026-12-05T21:34:12+00:00",
+  "last_run": "2026-12-06T02:42:47+00:00",
+  "last_market_data": "2026-12-06T02:42:46+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-05",
-  "day_start_equity": 10126.9729,
+  "day": "2026-12-06",
+  "day_start_equity": 10063.8472,
   "halted": false,
-  "run_count": 229
+  "run_count": 230
 }
