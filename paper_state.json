@@ -2,10 +2,60 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 8083.277091757995,
-  "equity": 10132.5946,
-  "realized_pnl": 87.09004289799364,
+  "cash": 4063.1302946377036,
+  "equity": 10157.8303,
+  "realized_pnl": 173.08538587770286,
   "positions": [
+    {
+      "id": "1796637002932XRP-USDT",
+      "symbol": "XRP-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 2502.9234573472536,
+      "entry": 0.812896245,
+      "entry_time": "2026-12-07T09:50:02+00:00",
+      "margin": 2034.61708,
+      "entry_fee": 2.03461708,
+      "stop": 0.7947730307142857,
+      "take": 0.8491426735714286,
+      "fill_type": "SIMULATED",
+      "mark": 0.81249,
+      "unrealized_pnl": -5.085
+    },
+    {
+      "id": "1796637002932SOL-USDT",
+      "symbol": "SOL-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 32.392486139854576,
+      "entry": 62.811389999999996,
+      "entry_time": "2026-12-07T09:50:02+00:00",
+      "margin": 2034.61708,
+      "entry_fee": 2.03461708,
+      "stop": 61.336032857142854,
+      "take": 65.76210428571427,
+      "fill_type": "SIMULATED",
+      "mark": 62.78,
+      "unrealized_pnl": -5.085
+    },
+    {
+      "id": "1796637002932DOGE-USDT",
+      "symbol": "DOGE-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 40349.211901985516,
+      "entry": 0.050425199999999996,
+      "entry_time": "2026-12-07T09:50:02+00:00",
+      "margin": 2034.61708,
+      "entry_fee": 2.03461708,
+      "stop": 0.04928984285714286,
+      "take": 0.05269591428571428,
+      "fill_type": "SIMULATED",
+      "mark": 0.0504,
+      "unrealized_pnl": -5.085
+    }
+  ],
+  "trades": [
     {
       "id": "1796554560227BNB-USDT",
       "symbol": "BNB-USDT",
@@ -20,10 +70,13 @@
       "take": 463.61256007142856,
       "fill_type": "SIMULATED",
       "mark": 455.489,
-      "unrealized_pnl": 45.5045
-    }
-  ],
-  "trades": [
+      "unrealized_pnl": 45.5045,
+      "exit": 464.48863950000003,
+      "exit_time": "2026-12-07T09:50:02+00:00",
+      "exit_fee": 2.0919001943140234,
+      "net_pnl": 85.9953,
+      "reason": "TARGET"
+    },
     {
       "id": "1796426760021BTC-USDT",
       "symbol": "BTC-USDT",
@@ -2211,6 +2264,26 @@
   ],
   "events": [
     {
+      "time": "2026-12-07T09:50:02+00:00",
+      "message": "Cycle completed; equity 10157.8303"
+    },
+    {
+      "time": "2026-12-07T09:50:02+00:00",
+      "message": "SIM OPEN LONG DOGE-USDT notional 2034.62"
+    },
+    {
+      "time": "2026-12-07T09:50:02+00:00",
+      "message": "SIM OPEN LONG SOL-USDT notional 2034.62"
+    },
+    {
+      "time": "2026-12-07T09:50:02+00:00",
+      "message": "SIM OPEN LONG XRP-USDT notional 2034.62"
+    },
+    {
+      "time": "2026-12-07T09:50:02+00:00",
+      "message": "SIM CLOSE LONG BNB-USDT TARGET PNL 86.0"
+    },
+    {
       "time": "2026-12-07T01:09:38+00:00",
       "message": "Cycle completed; equity 10132.5946"
     },
@@ -2509,26 +2582,6 @@
     {
       "time": "2026-11-24T00:22:14+00:00",
       "message": "SIM CLOSE LONG NEAR-USDT TIME EXIT PNL 51.93"
-    },
-    {
-      "time": "2026-11-24T00:22:14+00:00",
-      "message": "SIM CLOSE LONG XRP-USDT TIME EXIT PNL 18.05"
-    },
-    {
-      "time": "2026-11-23T12:38:25+00:00",
-      "message": "Cycle completed; equity 9905.3434"
-    },
-    {
-      "time": "2026-11-23T03:09:50+00:00",
-      "message": "Cycle completed; equity 9861.4026"
-    },
-    {
-      "time": "2026-11-22T22:42:04+00:00",
-      "message": "Cycle completed; equity 9856.5528"
-    },
-    {
-      "time": "2026-11-22T17:26:15+00:00",
-      "message": "Cycle completed; equity 9884.5265"
     }
   ],
   "equity_curve": [
@@ -3463,14 +3516,18 @@
     {
       "time": "2026-12-07T01:09:38+00:00",
       "equity": 10132.5946
+    },
+    {
+      "time": "2026-12-07T09:50:02+00:00",
+      "equity": 10157.8303
     }
   ],
-  "last_run": "2026-12-07T01:09:38+00:00",
-  "last_market_data": "2026-12-07T01:09:37+00:00",
+  "last_run": "2026-12-07T09:50:02+00:00",
+  "last_market_data": "2026-12-07T09:50:02+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-07",
   "day_start_equity": 10141.0126,
   "halted": false,
-  "run_count": 233
+  "run_count": 234
 }
