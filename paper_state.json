@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 7957.014604686234,
-  "equity": 9943.7825,
+  "equity": 9959.5565,
   "realized_pnl": -51.244564233768386,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.5170245,
       "take": 0.5537445000000001,
       "fill_type": "SIMULATED",
-      "mark": 0.529,
-      "unrealized_pnl": -4.9729
+      "mark": 0.5332,
+      "unrealized_pnl": 10.8011
     }
   ],
   "trades": [
@@ -2295,6 +2295,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-08T08:26:10+00:00",
+      "message": "Cycle completed; equity 9959.5565"
+    },
+    {
       "time": "2026-12-07T23:24:18+00:00",
       "message": "Cycle completed; equity 9943.7825"
     },
@@ -2609,10 +2613,6 @@
     {
       "time": "2026-11-24T20:40:35+00:00",
       "message": "Cycle completed; equity 9939.141"
-    },
-    {
-      "time": "2026-11-24T20:40:34+00:00",
-      "message": "SIM CLOSE LONG ETH-USDT STOP PNL -55.08"
     }
   ],
   "equity_curve": [
@@ -3555,14 +3555,18 @@
     {
       "time": "2026-12-07T23:24:18+00:00",
       "equity": 9943.7825
+    },
+    {
+      "time": "2026-12-08T08:26:10+00:00",
+      "equity": 9959.5565
     }
   ],
-  "last_run": "2026-12-07T23:24:18+00:00",
-  "last_market_data": "2026-12-07T23:24:17+00:00",
+  "last_run": "2026-12-08T08:26:10+00:00",
+  "last_market_data": "2026-12-08T08:26:09+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-07",
-  "day_start_equity": 10141.0126,
+  "day": "2026-12-08",
+  "day_start_equity": 9943.7825,
   "halted": false,
-  "run_count": 235
+  "run_count": 236
 }
