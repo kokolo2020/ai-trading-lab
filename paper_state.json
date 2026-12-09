@@ -2,9 +2,9 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 3986.985461606233,
-  "equity": 9877.0835,
-  "realized_pnl": -51.244564233768386,
+  "cash": 5827.078303129325,
+  "equity": 9898.7301,
+  "realized_pnl": -189.53332791067695,
   "positions": [
     {
       "id": "1796685858491DOT-USDT",
@@ -19,8 +19,8 @@
       "stop": 0.5170245,
       "take": 0.5537445000000001,
       "fill_type": "SIMULATED",
-      "mark": 0.5174,
-      "unrealized_pnl": -48.5391
+      "mark": 0.5381,
+      "unrealized_pnl": 29.204
     },
     {
       "id": "1796762672668XRP-USDT",
@@ -35,9 +35,11 @@
       "stop": 0.7784479785714286,
       "take": 0.8205921928571429,
       "fill_type": "SIMULATED",
-      "mark": 0.78683,
-      "unrealized_pnl": -18.1904
-    },
+      "mark": 0.81763,
+      "unrealized_pnl": 59.0594
+    }
+  ],
+  "trades": [
     {
       "id": "1796792920336ETH-USDT",
       "symbol": "ETH-USDT",
@@ -52,10 +54,13 @@
       "take": 1375.1541471428575,
       "fill_type": "SIMULATED",
       "mark": 1421.42,
-      "unrealized_pnl": -4.9425
-    }
-  ],
-  "trades": [
+      "unrealized_pnl": -4.9425,
+      "exit": 1517.17821,
+      "exit_time": "2026-12-09T18:56:01+00:00",
+      "exit_fee": 2.1106069515253836,
+      "net_pnl": -138.2888,
+      "reason": "STOP"
+    },
     {
       "id": "1796637002932DOGE-USDT",
       "symbol": "DOGE-USDT",
@@ -2327,6 +2332,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-09T18:56:02+00:00",
+      "message": "Cycle completed; equity 9898.7301"
+    },
+    {
+      "time": "2026-12-09T18:56:01+00:00",
+      "message": "SIM CLOSE SHORT ETH-USDT STOP PNL -138.29"
+    },
+    {
       "time": "2026-12-09T05:08:40+00:00",
       "message": "Cycle completed; equity 9877.0835"
     },
@@ -2637,14 +2650,6 @@
     {
       "time": "2026-11-25T22:45:00+00:00",
       "message": "Cycle completed; equity 9912.1303"
-    },
-    {
-      "time": "2026-11-25T22:45:00+00:00",
-      "message": "SIM OPEN LONG SOL-USDT notional 1983.42"
-    },
-    {
-      "time": "2026-11-25T13:37:11+00:00",
-      "message": "Cycle completed; equity 10053.3447"
     }
   ],
   "equity_curve": [
@@ -3599,14 +3604,18 @@
     {
       "time": "2026-12-09T05:08:40+00:00",
       "equity": 9877.0835
+    },
+    {
+      "time": "2026-12-09T18:56:02+00:00",
+      "equity": 9898.7301
     }
   ],
-  "last_run": "2026-12-09T05:08:40+00:00",
-  "last_market_data": "2026-12-09T05:08:39+00:00",
+  "last_run": "2026-12-09T18:56:02+00:00",
+  "last_market_data": "2026-12-09T18:56:01+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-09",
   "day_start_equity": 9943.3167,
   "halted": false,
-  "run_count": 238
+  "run_count": 239
 }
