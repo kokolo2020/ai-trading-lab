@@ -2,10 +2,28 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 5827.078303129325,
-  "equity": 9898.7301,
-  "realized_pnl": -189.53332791067695,
+  "cash": 7899.566271209337,
+  "equity": 9934.7229,
+  "realized_pnl": -108.78619091066457,
   "positions": [
+    {
+      "id": "1796762672668XRP-USDT",
+      "symbol": "XRP-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 2510.621825812255,
+      "entry": 0.79249605,
+      "entry_time": "2026-12-08T20:44:32+00:00",
+      "margin": 1989.65788,
+      "entry_fee": 1.98965788,
+      "stop": 0.7784479785714286,
+      "take": 0.8205921928571429,
+      "fill_type": "SIMULATED",
+      "mark": 0.81143,
+      "unrealized_pnl": 43.5091
+    }
+  ],
+  "trades": [
     {
       "id": "1796685858491DOT-USDT",
       "symbol": "DOT-USDT",
@@ -20,26 +38,13 @@
       "take": 0.5537445000000001,
       "fill_type": "SIMULATED",
       "mark": 0.5381,
-      "unrealized_pnl": 29.204
+      "unrealized_pnl": 29.204,
+      "exit": 0.5518239500000001,
+      "exit_time": "2026-12-10T08:06:46+00:00",
+      "exit_fee": 2.0745625306106232,
+      "net_pnl": 80.7471,
+      "reason": "TIME EXIT"
     },
-    {
-      "id": "1796762672668XRP-USDT",
-      "symbol": "XRP-USDT",
-      "side": "LONG",
-      "direction": 1,
-      "qty": 2510.621825812255,
-      "entry": 0.79249605,
-      "entry_time": "2026-12-08T20:44:32+00:00",
-      "margin": 1989.65788,
-      "entry_fee": 1.98965788,
-      "stop": 0.7784479785714286,
-      "take": 0.8205921928571429,
-      "fill_type": "SIMULATED",
-      "mark": 0.81763,
-      "unrealized_pnl": 59.0594
-    }
-  ],
-  "trades": [
     {
       "id": "1796792920336ETH-USDT",
       "symbol": "ETH-USDT",
@@ -2332,6 +2337,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-10T08:06:47+00:00",
+      "message": "Cycle completed; equity 9934.7229"
+    },
+    {
+      "time": "2026-12-10T08:06:46+00:00",
+      "message": "SIM CLOSE LONG DOT-USDT TIME EXIT PNL 80.75"
+    },
+    {
       "time": "2026-12-09T18:56:02+00:00",
       "message": "Cycle completed; equity 9898.7301"
     },
@@ -2642,14 +2655,6 @@
     {
       "time": "2026-11-26T04:31:17+00:00",
       "message": "SIM CLOSE SHORT ETH-USDT STOP PNL -49.22"
-    },
-    {
-      "time": "2026-11-26T04:31:17+00:00",
-      "message": "SIM CLOSE SHORT XRP-USDT STOP PNL -53.99"
-    },
-    {
-      "time": "2026-11-25T22:45:00+00:00",
-      "message": "Cycle completed; equity 9912.1303"
     }
   ],
   "equity_curve": [
@@ -3608,14 +3613,18 @@
     {
       "time": "2026-12-09T18:56:02+00:00",
       "equity": 9898.7301
+    },
+    {
+      "time": "2026-12-10T08:06:47+00:00",
+      "equity": 9934.7229
     }
   ],
-  "last_run": "2026-12-09T18:56:02+00:00",
-  "last_market_data": "2026-12-09T18:56:01+00:00",
+  "last_run": "2026-12-10T08:06:47+00:00",
+  "last_market_data": "2026-12-10T08:06:46+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-09",
-  "day_start_equity": 9943.3167,
+  "day": "2026-12-10",
+  "day_start_equity": 9898.7301,
   "halted": false,
-  "run_count": 239
+  "run_count": 240
 }
