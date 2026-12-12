@@ -2341,6 +2341,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-12T08:42:27+00:00",
+      "message": "Cycle completed; equity 9860.3046"
+    },
+    {
       "time": "2026-12-11T17:04:03+00:00",
       "message": "Cycle completed; equity 9860.3046"
     },
@@ -2655,10 +2659,6 @@
     {
       "time": "2026-11-26T23:06:56+00:00",
       "message": "Cycle completed; equity 9843.3104"
-    },
-    {
-      "time": "2026-11-26T14:19:53+00:00",
-      "message": "Cycle completed; equity 9861.7092"
     }
   ],
   "equity_curve": [
@@ -3629,14 +3629,18 @@
     {
       "time": "2026-12-11T17:04:03+00:00",
       "equity": 9860.3046
+    },
+    {
+      "time": "2026-12-12T08:42:27+00:00",
+      "equity": 9860.3046
     }
   ],
-  "last_run": "2026-12-11T17:04:03+00:00",
-  "last_market_data": "2026-12-11T17:04:03+00:00",
+  "last_run": "2026-12-12T08:42:27+00:00",
+  "last_market_data": "2026-12-12T08:42:26+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-11",
-  "day_start_equity": 9934.7229,
+  "day": "2026-12-12",
+  "day_start_equity": 9860.3046,
   "halted": false,
-  "run_count": 242
+  "run_count": 243
 }
