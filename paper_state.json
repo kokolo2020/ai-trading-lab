@@ -2341,6 +2341,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-14T04:42:33+00:00",
+      "message": "Cycle completed; equity 9860.3046"
+    },
+    {
       "time": "2026-12-13T13:51:06+00:00",
       "message": "Cycle completed; equity 9860.3046"
     },
@@ -2655,10 +2659,6 @@
     {
       "time": "2026-11-27T14:53:45+00:00",
       "message": "SIM CLOSE LONG ETH-USDT STOP PNL -87.14"
-    },
-    {
-      "time": "2026-11-27T04:59:20+00:00",
-      "message": "Cycle completed; equity 9912.9179"
     }
   ],
   "equity_curve": [
@@ -3641,14 +3641,18 @@
     {
       "time": "2026-12-13T13:51:06+00:00",
       "equity": 9860.3046
+    },
+    {
+      "time": "2026-12-14T04:42:33+00:00",
+      "equity": 9860.3046
     }
   ],
-  "last_run": "2026-12-13T13:51:06+00:00",
-  "last_market_data": "2026-12-13T13:51:05+00:00",
+  "last_run": "2026-12-14T04:42:33+00:00",
+  "last_market_data": "2026-12-14T04:42:32+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "day_start_equity": 9860.3046,
   "halted": false,
-  "run_count": 245
+  "run_count": 246
 }
