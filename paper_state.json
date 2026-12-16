@@ -2,10 +2,59 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 9860.304589818234,
-  "equity": 9860.3046,
+  "cash": 3938.205647058233,
+  "equity": 9845.5097,
   "realized_pnl": -139.69541018176727,
-  "positions": [],
+  "positions": [
+    {
+      "id": "1797406220959BTC-USDT",
+      "symbol": "BTC-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 0.04468386739926806,
+      "entry": 44133.62215,
+      "entry_time": "2026-12-16T07:30:20+00:00",
+      "margin": 1972.06092,
+      "entry_fee": 1.9720609199999999,
+      "stop": 44952.694292857144,
+      "take": 42495.47786428572,
+      "fill_type": "SIMULATED",
+      "mark": 44155.7,
+      "unrealized_pnl": -4.9316
+    },
+    {
+      "id": "1797406220959SOL-USDT",
+      "symbol": "SOL-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 35.67897728249296,
+      "entry": 55.27235,
+      "entry_time": "2026-12-16T07:30:20+00:00",
+      "margin": 1972.06092,
+      "entry_fee": 1.9720609199999999,
+      "stop": 56.26806428571429,
+      "take": 53.28092142857143,
+      "fill_type": "SIMULATED",
+      "mark": 55.3,
+      "unrealized_pnl": -4.9316
+    },
+    {
+      "id": "1797406220959XRP-USDT",
+      "symbol": "XRP-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 2668.2274142237047,
+      "entry": 0.73909027,
+      "entry_time": "2026-12-16T07:30:20+00:00",
+      "margin": 1972.06092,
+      "entry_fee": 1.9720609199999999,
+      "stop": 0.7508639842857143,
+      "take": 0.7155428414285714,
+      "fill_type": "SIMULATED",
+      "mark": 0.73946,
+      "unrealized_pnl": -4.9316
+    }
+  ],
   "trades": [
     {
       "id": "1796762672668XRP-USDT",
@@ -2341,6 +2390,22 @@
   ],
   "events": [
     {
+      "time": "2026-12-16T07:30:20+00:00",
+      "message": "Cycle completed; equity 9845.5097"
+    },
+    {
+      "time": "2026-12-16T07:30:20+00:00",
+      "message": "SIM OPEN SHORT XRP-USDT notional 1972.06"
+    },
+    {
+      "time": "2026-12-16T07:30:20+00:00",
+      "message": "SIM OPEN SHORT SOL-USDT notional 1972.06"
+    },
+    {
+      "time": "2026-12-16T07:30:20+00:00",
+      "message": "SIM OPEN SHORT BTC-USDT notional 1972.06"
+    },
+    {
       "time": "2026-12-15T15:45:35+00:00",
       "message": "Cycle completed; equity 9860.3046"
     },
@@ -2643,22 +2708,6 @@
     {
       "time": "2026-11-28T04:44:20+00:00",
       "message": "Cycle completed; equity 9761.4007"
-    },
-    {
-      "time": "2026-11-28T04:44:19+00:00",
-      "message": "SIM CLOSE LONG XRP-USDT TIME EXIT PNL -22.73"
-    },
-    {
-      "time": "2026-11-27T23:10:58+00:00",
-      "message": "Cycle completed; equity 9764.2315"
-    },
-    {
-      "time": "2026-11-27T23:10:58+00:00",
-      "message": "SIM OPEN SHORT ETH-USDT notional 1953.82"
-    },
-    {
-      "time": "2026-11-27T23:10:58+00:00",
-      "message": "SIM CLOSE LONG SOL-USDT TIME EXIT PNL 23.54"
     }
   ],
   "equity_curve": [
@@ -3653,14 +3702,18 @@
     {
       "time": "2026-12-15T15:45:35+00:00",
       "equity": 9860.3046
+    },
+    {
+      "time": "2026-12-16T07:30:20+00:00",
+      "equity": 9845.5097
     }
   ],
-  "last_run": "2026-12-15T15:45:35+00:00",
-  "last_market_data": "2026-12-15T15:45:33+00:00",
+  "last_run": "2026-12-16T07:30:20+00:00",
+  "last_market_data": "2026-12-16T07:30:20+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "day_start_equity": 9860.3046,
   "halted": false,
-  "run_count": 248
+  "run_count": 249
 }
