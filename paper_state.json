@@ -2,26 +2,10 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 3916.414492109673,
-  "equity": 9930.3175,
-  "realized_pnl": -194.25512095032693,
+  "cash": 3948.1853607135918,
+  "equity": 9987.0742,
+  "realized_pnl": -125.18220756640864,
   "positions": [
-    {
-      "id": "1797619508809SOL-USDT",
-      "symbol": "SOL-USDT",
-      "side": "LONG",
-      "direction": 1,
-      "qty": 33.813505184616595,
-      "entry": 57.998985,
-      "entry_time": "2026-12-18T18:45:08+00:00",
-      "margin": 1961.14898,
-      "entry_fee": 1.96114898,
-      "stop": 56.93891357142857,
-      "take": 60.11912785714285,
-      "fill_type": "SIMULATED",
-      "mark": 59.28,
-      "unrealized_pnl": 39.35
-    },
     {
       "id": "1797619508809ETH-USDT",
       "symbol": "ETH-USDT",
@@ -35,8 +19,8 @@
       "stop": 1474.7068371428572,
       "take": 1570.7252657142858,
       "fill_type": "SIMULATED",
-      "mark": 1552.02,
-      "unrealized_pnl": 54.9907
+      "mark": 1564.85,
+      "unrealized_pnl": 71.6736
     },
     {
       "id": "1797619508809BTC-USDT",
@@ -51,11 +35,48 @@
       "stop": 45016.94752142858,
       "take": 47698.63680714286,
       "fill_type": "SIMULATED",
-      "mark": 46711.2,
-      "unrealized_pnl": 30.2319
+      "mark": 47070.8,
+      "unrealized_pnl": 45.5774
+    },
+    {
+      "id": "1797663339173SOL-USDT",
+      "symbol": "SOL-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 33.1851645202486,
+      "entry": 60.22009499999999,
+      "entry_time": "2026-12-19T06:55:39+00:00",
+      "margin": 1998.41376,
+      "entry_fee": 1.99841376,
+      "stop": 58.78359499999999,
+      "take": 63.09309499999999,
+      "fill_type": "SIMULATED",
+      "mark": 60.19,
+      "unrealized_pnl": -4.9945
     }
   ],
   "trades": [
+    {
+      "id": "1797619508809SOL-USDT",
+      "symbol": "SOL-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 33.813505184616595,
+      "entry": 57.998985,
+      "entry_time": "2026-12-18T18:45:08+00:00",
+      "margin": 1961.14898,
+      "entry_fee": 1.96114898,
+      "stop": 56.93891357142857,
+      "take": 60.11912785714285,
+      "fill_type": "SIMULATED",
+      "mark": 59.28,
+      "unrealized_pnl": 39.35,
+      "exit": 60.159905,
+      "exit_time": "2026-12-19T06:55:38+00:00",
+      "exit_fee": 2.0342172596235417,
+      "net_pnl": 69.0729,
+      "reason": "TARGET"
+    },
     {
       "id": "1797406220959XRP-USDT",
       "symbol": "XRP-USDT",
@@ -2474,6 +2495,18 @@
   ],
   "events": [
     {
+      "time": "2026-12-19T06:55:39+00:00",
+      "message": "Cycle completed; equity 9987.0742"
+    },
+    {
+      "time": "2026-12-19T06:55:39+00:00",
+      "message": "SIM OPEN LONG SOL-USDT notional 1998.41"
+    },
+    {
+      "time": "2026-12-19T06:55:38+00:00",
+      "message": "SIM CLOSE LONG SOL-USDT TARGET PNL 69.07"
+    },
+    {
       "time": "2026-12-19T01:34:30+00:00",
       "message": "Cycle completed; equity 9930.3175"
     },
@@ -2780,18 +2813,6 @@
     {
       "time": "2026-12-03T11:56:29+00:00",
       "message": "Cycle completed; equity 9693.4713"
-    },
-    {
-      "time": "2026-12-03T11:56:29+00:00",
-      "message": "SIM OPEN SHORT ETH-USDT notional 1657.36"
-    },
-    {
-      "time": "2026-12-03T11:56:29+00:00",
-      "message": "SIM OPEN SHORT SOL-USDT notional 1529.39"
-    },
-    {
-      "time": "2026-12-03T11:56:29+00:00",
-      "message": "SIM OPEN SHORT BTC-USDT notional 1510.34"
     }
   ],
   "equity_curve": [
@@ -3838,14 +3859,18 @@
     {
       "time": "2026-12-19T01:34:30+00:00",
       "equity": 9930.3175
+    },
+    {
+      "time": "2026-12-19T06:55:39+00:00",
+      "equity": 9987.0742
     }
   ],
-  "last_run": "2026-12-19T01:34:30+00:00",
-  "last_market_data": "2026-12-19T01:34:30+00:00",
+  "last_run": "2026-12-19T06:55:39+00:00",
+  "last_market_data": "2026-12-19T06:55:38+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-19",
   "day_start_equity": 9793.0849,
   "halted": false,
-  "run_count": 261
+  "run_count": 262
 }
