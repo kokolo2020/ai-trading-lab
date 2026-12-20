@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 3948.1853607135918,
-  "equity": 9938.0146,
+  "equity": 9940.2423,
   "realized_pnl": -125.18220756640864,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 1474.7068371428572,
       "take": 1570.7252657142858,
       "fill_type": "SIMULATED",
-      "mark": 1540.32,
-      "unrealized_pnl": 39.7771
+      "mark": 1542.9,
+      "unrealized_pnl": 43.1319
     },
     {
       "id": "1797619508809BTC-USDT",
@@ -35,8 +35,8 @@
       "stop": 45016.94752142858,
       "take": 47698.63680714286,
       "fill_type": "SIMULATED",
-      "mark": 46521.0,
-      "unrealized_pnl": 22.1153
+      "mark": 46789.8,
+      "unrealized_pnl": 33.5861
     },
     {
       "id": "1797663339173SOL-USDT",
@@ -51,8 +51,8 @@
       "stop": 58.78359499999999,
       "take": 63.09309499999999,
       "fill_type": "SIMULATED",
-      "mark": 60.38,
-      "unrealized_pnl": 1.3043
+      "mark": 60.0,
+      "unrealized_pnl": -11.2934
     }
   ],
   "trades": [
@@ -2495,6 +2495,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-20T18:38:34+00:00",
+      "message": "Cycle completed; equity 9940.2423"
+    },
+    {
       "time": "2026-12-20T14:18:47+00:00",
       "message": "Cycle completed; equity 9938.0146"
     },
@@ -2809,10 +2813,6 @@
     {
       "time": "2026-12-04T23:26:00+00:00",
       "message": "SIM OPEN SHORT XRP-USDT notional 1028.5"
-    },
-    {
-      "time": "2026-12-04T23:25:57+00:00",
-      "message": "SIM CLOSE SHORT DOT-USDT TARGET PNL 187.98"
     }
   ],
   "equity_curve": [
@@ -3891,14 +3891,18 @@
     {
       "time": "2026-12-20T14:18:47+00:00",
       "equity": 9938.0146
+    },
+    {
+      "time": "2026-12-20T18:38:34+00:00",
+      "equity": 9940.2423
     }
   ],
-  "last_run": "2026-12-20T14:18:47+00:00",
-  "last_market_data": "2026-12-20T14:18:47+00:00",
+  "last_run": "2026-12-20T18:38:34+00:00",
+  "last_market_data": "2026-12-20T18:38:34+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-20",
   "day_start_equity": 9975.9473,
   "halted": false,
-  "run_count": 269
+  "run_count": 270
 }
