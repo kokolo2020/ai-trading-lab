@@ -2,10 +2,28 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 5941.063734758922,
-  "equity": 9894.9445,
-  "realized_pnl": -77.73183804107802,
+  "cash": 7903.342322096431,
+  "equity": 9895.7347,
+  "realized_pnl": -115.86542446356805,
   "positions": [
+    {
+      "id": "1797803731446SUI-USDT",
+      "symbol": "SUI-USDT",
+      "side": "SHORT",
+      "direction": -1,
+      "qty": 3373.8979919407557,
+      "entry": 0.5865066,
+      "entry_time": "2026-12-20T21:55:31+00:00",
+      "margin": 1978.81344,
+      "entry_fee": 1.97881344,
+      "stop": 0.5974230285714285,
+      "take": 0.5646737428571429,
+      "fill_type": "SIMULATED",
+      "mark": 0.5819,
+      "unrealized_pnl": 11.6001
+    }
+  ],
+  "trades": [
     {
       "id": "1797663339173SOL-USDT",
       "symbol": "SOL-USDT",
@@ -20,26 +38,13 @@
       "take": 63.09309499999999,
       "fill_type": "SIMULATED",
       "mark": 58.81,
-      "unrealized_pnl": -50.7443
+      "unrealized_pnl": -50.7443,
+      "exit": 59.19039,
+      "exit_time": "2026-12-21T06:59:59+00:00",
+      "exit_fee": 1.9642428301676775,
+      "net_pnl": -38.1336,
+      "reason": "TIME EXIT"
     },
-    {
-      "id": "1797803731446SUI-USDT",
-      "symbol": "SUI-USDT",
-      "side": "SHORT",
-      "direction": -1,
-      "qty": 3373.8979919407557,
-      "entry": 0.5865066,
-      "entry_time": "2026-12-20T21:55:31+00:00",
-      "margin": 1978.81344,
-      "entry_fee": 1.97881344,
-      "stop": 0.5974230285714285,
-      "take": 0.5646737428571429,
-      "fill_type": "SIMULATED",
-      "mark": 0.5784,
-      "unrealized_pnl": 23.4206
-    }
-  ],
-  "trades": [
     {
       "id": "1797619508809BTC-USDT",
       "symbol": "BTC-USDT",
@@ -2521,6 +2526,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-21T07:00:00+00:00",
+      "message": "Cycle completed; equity 9895.7347"
+    },
+    {
+      "time": "2026-12-21T06:59:59+00:00",
+      "message": "SIM CLOSE LONG SOL-USDT TIME EXIT PNL -38.13"
+    },
+    {
       "time": "2026-12-21T00:56:43+00:00",
       "message": "Cycle completed; equity 9894.9445"
     },
@@ -2831,14 +2844,6 @@
     {
       "time": "2026-12-06T02:42:47+00:00",
       "message": "Cycle completed; equity 10063.2477"
-    },
-    {
-      "time": "2026-12-05T21:34:14+00:00",
-      "message": "Cycle completed; equity 10063.8472"
-    },
-    {
-      "time": "2026-12-05T13:45:47+00:00",
-      "message": "Cycle completed; equity 10178.4603"
     }
   ],
   "equity_curve": [
@@ -3929,14 +3934,18 @@
     {
       "time": "2026-12-21T00:56:43+00:00",
       "equity": 9894.9445
+    },
+    {
+      "time": "2026-12-21T07:00:00+00:00",
+      "equity": 9895.7347
     }
   ],
-  "last_run": "2026-12-21T00:56:43+00:00",
-  "last_market_data": "2026-12-21T00:56:43+00:00",
+  "last_run": "2026-12-21T07:00:00+00:00",
+  "last_market_data": "2026-12-21T06:59:59+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-21",
   "day_start_equity": 9889.1187,
   "halted": false,
-  "run_count": 272
+  "run_count": 273
 }
