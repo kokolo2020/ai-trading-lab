@@ -2,10 +2,11 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 7903.342322096431,
-  "equity": 9948.7579,
-  "realized_pnl": -115.86542446356805,
-  "positions": [
+  "cash": 9962.669178658361,
+  "equity": 9962.6692,
+  "realized_pnl": -37.330821341638625,
+  "positions": [],
+  "trades": [
     {
       "id": "1797803731446SUI-USDT",
       "symbol": "SUI-USDT",
@@ -20,10 +21,13 @@
       "take": 0.5646737428571429,
       "fill_type": "SIMULATED",
       "mark": 0.5662,
-      "unrealized_pnl": 64.6233
-    }
-  ],
-  "trades": [
+      "unrealized_pnl": 64.6233,
+      "exit": 0.5620808999999999,
+      "exit_time": "2026-12-21T23:17:40+00:00",
+      "exit_fee": 1.8964036198182523,
+      "net_pnl": 78.5346,
+      "reason": "TARGET"
+    },
     {
       "id": "1797663339173SOL-USDT",
       "symbol": "SOL-USDT",
@@ -2526,6 +2530,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-21T23:17:41+00:00",
+      "message": "Cycle completed; equity 9962.6692"
+    },
+    {
+      "time": "2026-12-21T23:17:40+00:00",
+      "message": "SIM CLOSE SHORT SUI-USDT TARGET PNL 78.53"
+    },
+    {
       "time": "2026-12-21T16:46:55+00:00",
       "message": "Cycle completed; equity 9948.7579"
     },
@@ -2836,14 +2848,6 @@
     {
       "time": "2026-12-06T10:56:00+00:00",
       "message": "SIM OPEN LONG DOGE-USDT notional 2001.81"
-    },
-    {
-      "time": "2026-12-06T10:55:58+00:00",
-      "message": "SIM CLOSE SHORT SUI-USDT STOP PNL -66.78"
-    },
-    {
-      "time": "2026-12-06T10:55:58+00:00",
-      "message": "SIM CLOSE SHORT XRP-USDT STOP PNL -57.81"
     }
   ],
   "equity_curve": [
@@ -3942,14 +3946,18 @@
     {
       "time": "2026-12-21T16:46:55+00:00",
       "equity": 9948.7579
+    },
+    {
+      "time": "2026-12-21T23:17:41+00:00",
+      "equity": 9962.6692
     }
   ],
-  "last_run": "2026-12-21T16:46:55+00:00",
-  "last_market_data": "2026-12-21T16:46:55+00:00",
+  "last_run": "2026-12-21T23:17:41+00:00",
+  "last_market_data": "2026-12-21T23:17:40+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-21",
   "day_start_equity": 9889.1187,
   "halted": false,
-  "run_count": 274
+  "run_count": 275
 }
