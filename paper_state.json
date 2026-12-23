@@ -2,10 +2,27 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 9660.029846516885,
-  "equity": 9660.0298,
+  "cash": 7950.527377691126,
+  "equity": 9655.7616,
   "realized_pnl": -339.9701534831138,
-  "positions": [],
+  "positions": [
+    {
+      "id": "1798020594962SUI-USDT",
+      "symbol": "SUI-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 3002.0070410654816,
+      "entry": 0.5688843,
+      "entry_time": "2026-12-23T10:09:54+00:00",
+      "margin": 1707.7946741516078,
+      "entry_fee": 1.7077946741516077,
+      "stop": 0.5527950142857143,
+      "take": 0.6010628714285715,
+      "fill_type": "SIMULATED",
+      "mark": 0.5686,
+      "unrealized_pnl": -4.2682
+    }
+  ],
   "trades": [
     {
       "id": "1797962586531XRP-USDT",
@@ -2572,6 +2589,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-23T10:09:54+00:00",
+      "message": "Cycle completed; equity 9655.7616"
+    },
+    {
+      "time": "2026-12-23T10:09:54+00:00",
+      "message": "SIM OPEN LONG SUI-USDT notional 1707.79"
+    },
+    {
       "time": "2026-12-23T03:12:25+00:00",
       "message": "Cycle completed; equity 9660.0298"
     },
@@ -2882,14 +2907,6 @@
     {
       "time": "2026-12-07T09:50:02+00:00",
       "message": "Cycle completed; equity 10157.8303"
-    },
-    {
-      "time": "2026-12-07T09:50:02+00:00",
-      "message": "SIM OPEN LONG DOGE-USDT notional 2034.62"
-    },
-    {
-      "time": "2026-12-07T09:50:02+00:00",
-      "message": "SIM OPEN LONG SOL-USDT notional 2034.62"
     }
   ],
   "equity_curve": [
@@ -4012,14 +4029,18 @@
     {
       "time": "2026-12-23T03:12:25+00:00",
       "equity": 9660.0298
+    },
+    {
+      "time": "2026-12-23T10:09:54+00:00",
+      "equity": 9655.7616
     }
   ],
-  "last_run": "2026-12-23T03:12:25+00:00",
-  "last_market_data": "2026-12-23T03:12:24+00:00",
+  "last_run": "2026-12-23T10:09:54+00:00",
+  "last_market_data": "2026-12-23T10:09:54+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-23",
   "day_start_equity": 9660.0298,
   "halted": false,
-  "run_count": 280
+  "run_count": 281
 }
