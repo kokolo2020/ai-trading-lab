@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 5791.387257726767,
-  "equity": 9633.3693,
+  "equity": 9639.64,
   "realized_pnl": -341.26677979323335,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.79379793,
       "take": 0.8462004299999999,
       "fill_type": "SIMULATED",
-      "mark": 0.80889,
-      "unrealized_pnl": -9.5141
+      "mark": 0.81285,
+      "unrealized_pnl": -0.0942
     },
     {
       "id": "1798162227808SOL-USDT",
@@ -35,8 +35,8 @@
       "stop": 60.12826785714285,
       "take": 63.58533928571428,
       "fill_type": "SIMULATED",
-      "mark": 60.9,
-      "unrealized_pnl": -15.8499
+      "mark": 60.8,
+      "unrealized_pnl": -18.999
     }
   ],
   "trades": [
@@ -2689,6 +2689,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-25T20:52:09+00:00",
+      "message": "Cycle completed; equity 9639.64"
+    },
+    {
       "time": "2026-12-25T15:38:08+00:00",
       "message": "Cycle completed; equity 9633.3693"
     },
@@ -3002,10 +3006,6 @@
     },
     {
       "time": "2026-12-13T00:35:24+00:00",
-      "message": "Cycle completed; equity 9860.3046"
-    },
-    {
-      "time": "2026-12-12T08:42:27+00:00",
       "message": "Cycle completed; equity 9860.3046"
     }
   ],
@@ -4169,14 +4169,18 @@
     {
       "time": "2026-12-25T15:38:08+00:00",
       "equity": 9633.3693
+    },
+    {
+      "time": "2026-12-25T20:52:09+00:00",
+      "equity": 9639.64
     }
   ],
-  "last_run": "2026-12-25T15:38:08+00:00",
-  "last_market_data": "2026-12-25T15:38:07+00:00",
+  "last_run": "2026-12-25T20:52:09+00:00",
+  "last_market_data": "2026-12-25T20:52:09+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-25",
   "day_start_equity": 9633.8145,
   "halted": false,
-  "run_count": 290
+  "run_count": 291
 }
