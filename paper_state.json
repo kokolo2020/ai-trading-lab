@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 4046.839038389457,
-  "equity": 9649.0504,
+  "equity": 9717.9433,
   "realized_pnl": -376.31253030478314,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.5527950142857143,
       "take": 0.6010628714285715,
       "fill_type": "SIMULATED",
-      "mark": 0.5817,
-      "unrealized_pnl": 35.0188
+      "mark": 0.5912,
+      "unrealized_pnl": 63.5093
     },
     {
       "id": "1798162227808XRP-USDT",
@@ -35,8 +35,8 @@
       "stop": 0.79379793,
       "take": 0.8462004299999999,
       "fill_type": "SIMULATED",
-      "mark": 0.81086,
-      "unrealized_pnl": -4.8279
+      "mark": 0.81871,
+      "unrealized_pnl": 13.8454
     },
     {
       "id": "1798162227808SOL-USDT",
@@ -51,8 +51,8 @@
       "stop": 60.12826785714285,
       "take": 63.58533928571428,
       "fill_type": "SIMULATED",
-      "mark": 61.25,
-      "unrealized_pnl": -4.8279
+      "mark": 61.94,
+      "unrealized_pnl": 16.9011
     }
   ],
   "trades": [
@@ -2684,6 +2684,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-25T08:01:27+00:00",
+      "message": "Cycle completed; equity 9717.9433"
+    },
+    {
       "time": "2026-12-25T01:30:27+00:00",
       "message": "Cycle completed; equity 9649.0504"
     },
@@ -2998,10 +3002,6 @@
     {
       "time": "2026-12-11T01:29:45+00:00",
       "message": "Cycle completed; equity 9860.3046"
-    },
-    {
-      "time": "2026-12-11T01:29:45+00:00",
-      "message": "SIM CLOSE LONG XRP-USDT TIME EXIT PNL -30.91"
     }
   ],
   "equity_curve": [
@@ -4156,14 +4156,18 @@
     {
       "time": "2026-12-25T01:30:27+00:00",
       "equity": 9649.0504
+    },
+    {
+      "time": "2026-12-25T08:01:27+00:00",
+      "equity": 9717.9433
     }
   ],
-  "last_run": "2026-12-25T01:30:27+00:00",
-  "last_market_data": "2026-12-25T01:30:27+00:00",
+  "last_run": "2026-12-25T08:01:27+00:00",
+  "last_market_data": "2026-12-25T08:01:26+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-25",
   "day_start_equity": 9633.8145,
   "halted": false,
-  "run_count": 288
+  "run_count": 289
 }
