@@ -2,26 +2,10 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 4046.839038389457,
-  "equity": 9717.9433,
-  "realized_pnl": -376.31253030478314,
+  "cash": 5791.387257726767,
+  "equity": 9633.3693,
+  "realized_pnl": -341.26677979323335,
   "positions": [
-    {
-      "id": "1798020594962SUI-USDT",
-      "symbol": "SUI-USDT",
-      "side": "LONG",
-      "direction": 1,
-      "qty": 3002.0070410654816,
-      "entry": 0.5688843,
-      "entry_time": "2026-12-23T10:09:54+00:00",
-      "margin": 1707.7946741516078,
-      "entry_fee": 1.7077946741516077,
-      "stop": 0.5527950142857143,
-      "take": 0.6010628714285715,
-      "fill_type": "SIMULATED",
-      "mark": 0.5912,
-      "unrealized_pnl": 63.5093
-    },
     {
       "id": "1798162227808XRP-USDT",
       "symbol": "XRP-USDT",
@@ -35,8 +19,8 @@
       "stop": 0.79379793,
       "take": 0.8462004299999999,
       "fill_type": "SIMULATED",
-      "mark": 0.81871,
-      "unrealized_pnl": 13.8454
+      "mark": 0.80889,
+      "unrealized_pnl": -9.5141
     },
     {
       "id": "1798162227808SOL-USDT",
@@ -51,11 +35,32 @@
       "stop": 60.12826785714285,
       "take": 63.58533928571428,
       "fill_type": "SIMULATED",
-      "mark": 61.94,
-      "unrealized_pnl": 16.9011
+      "mark": 60.9,
+      "unrealized_pnl": -15.8499
     }
   ],
   "trades": [
+    {
+      "id": "1798020594962SUI-USDT",
+      "symbol": "SUI-USDT",
+      "side": "LONG",
+      "direction": 1,
+      "qty": 3002.0070410654816,
+      "entry": 0.5688843,
+      "entry_time": "2026-12-23T10:09:54+00:00",
+      "margin": 1707.7946741516078,
+      "entry_fee": 1.7077946741516077,
+      "stop": 0.5527950142857143,
+      "take": 0.6010628714285715,
+      "fill_type": "SIMULATED",
+      "mark": 0.5912,
+      "unrealized_pnl": 63.5093,
+      "exit": 0.581709,
+      "exit_time": "2026-12-25T15:38:07+00:00",
+      "exit_fee": 1.7462945138511605,
+      "net_pnl": 35.0458,
+      "reason": "TIME EXIT"
+    },
     {
       "id": "1798129555223XRP-USDT",
       "symbol": "XRP-USDT",
@@ -2684,6 +2689,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-25T15:38:08+00:00",
+      "message": "Cycle completed; equity 9633.3693"
+    },
+    {
+      "time": "2026-12-25T15:38:07+00:00",
+      "message": "SIM CLOSE LONG SUI-USDT TIME EXIT PNL 35.05"
+    },
+    {
       "time": "2026-12-25T08:01:27+00:00",
       "message": "Cycle completed; equity 9717.9433"
     },
@@ -2993,14 +3006,6 @@
     },
     {
       "time": "2026-12-12T08:42:27+00:00",
-      "message": "Cycle completed; equity 9860.3046"
-    },
-    {
-      "time": "2026-12-11T17:04:03+00:00",
-      "message": "Cycle completed; equity 9860.3046"
-    },
-    {
-      "time": "2026-12-11T01:29:45+00:00",
       "message": "Cycle completed; equity 9860.3046"
     }
   ],
@@ -4160,14 +4165,18 @@
     {
       "time": "2026-12-25T08:01:27+00:00",
       "equity": 9717.9433
+    },
+    {
+      "time": "2026-12-25T15:38:08+00:00",
+      "equity": 9633.3693
     }
   ],
-  "last_run": "2026-12-25T08:01:27+00:00",
-  "last_market_data": "2026-12-25T08:01:26+00:00",
+  "last_run": "2026-12-25T15:38:08+00:00",
+  "last_market_data": "2026-12-25T15:38:07+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-25",
   "day_start_equity": 9633.8145,
   "halted": false,
-  "run_count": 289
+  "run_count": 290
 }
