@@ -2,10 +2,11 @@
   "version": "9.2",
   "mode": "PAPER",
   "initial_equity": 10000,
-  "cash": 7592.212952533426,
-  "equity": 9482.9126,
-  "realized_pnl": -497.6292379065746,
-  "positions": [
+  "cash": 9472.047542011907,
+  "equity": 9472.0475,
+  "realized_pnl": -527.9524579880934,
+  "positions": [],
+  "trades": [
     {
       "id": "1798267630611SOL-USDT",
       "symbol": "SOL-USDT",
@@ -20,10 +21,13 @@
       "take": 58.343784285714285,
       "fill_type": "SIMULATED",
       "mark": 60.32,
-      "unrealized_pnl": -19.4582
-    }
-  ],
-  "trades": [
+      "unrealized_pnl": -19.4582,
+      "exit": 60.660315,
+      "exit_time": "2026-12-27T14:53:04+00:00",
+      "exit_fee": 1.9347298007207978,
+      "net_pnl": -30.3232,
+      "reason": "STOP"
+    },
     {
       "id": "1798162227808XRP-USDT",
       "symbol": "XRP-USDT",
@@ -2757,6 +2761,14 @@
   ],
   "events": [
     {
+      "time": "2026-12-27T14:53:05+00:00",
+      "message": "Cycle completed; equity 9472.0475"
+    },
+    {
+      "time": "2026-12-27T14:53:04+00:00",
+      "message": "SIM CLOSE SHORT SOL-USDT STOP PNL -30.32"
+    },
+    {
       "time": "2026-12-27T07:49:10+00:00",
       "message": "Cycle completed; equity 9482.9126"
     },
@@ -3067,14 +3079,6 @@
     {
       "time": "2026-12-17T06:17:50+00:00",
       "message": "Cycle completed; equity 9805.7449"
-    },
-    {
-      "time": "2026-12-17T06:17:50+00:00",
-      "message": "SIM CLOSE SHORT XRP-USDT DAILY HALT PNL -33.92"
-    },
-    {
-      "time": "2026-12-17T06:17:50+00:00",
-      "message": "SIM CLOSE SHORT BTC-USDT STOP PNL -46.56"
     }
   ],
   "equity_curve": [
@@ -4269,14 +4273,18 @@
     {
       "time": "2026-12-27T07:49:10+00:00",
       "equity": 9482.9126
+    },
+    {
+      "time": "2026-12-27T14:53:05+00:00",
+      "equity": 9472.0475
     }
   ],
-  "last_run": "2026-12-27T07:49:10+00:00",
-  "last_market_data": "2026-12-27T07:49:08+00:00",
+  "last_run": "2026-12-27T14:53:05+00:00",
+  "last_market_data": "2026-12-27T14:53:04+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-27",
   "day_start_equity": 9499.8483,
   "halted": false,
-  "run_count": 298
+  "run_count": 299
 }
