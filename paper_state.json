@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 5720.030097309723,
-  "equity": 9545.4605,
+  "equity": 9517.5264,
   "realized_pnl": -459.70799723027716,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 1553.24982,
       "take": 1609.81734,
       "fill_type": "SIMULATED",
-      "mark": 1583.46,
-      "unrealized_pnl": 9.9422
+      "mark": 1563.38,
+      "unrealized_pnl": -14.3833
     },
     {
       "id": "1798643871795BTC-USDT",
@@ -35,8 +35,8 @@
       "stop": 48166.920621428566,
       "take": 50241.70990714286,
       "fill_type": "SIMULATED",
-      "mark": 48834.1,
-      "unrealized_pnl": -4.7737
+      "mark": 48741.7,
+      "unrealized_pnl": -8.3823
     }
   ],
   "trades": [
@@ -2878,6 +2878,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-30T21:28:52+00:00",
+      "message": "Cycle completed; equity 9517.5264"
+    },
+    {
       "time": "2026-12-30T15:17:51+00:00",
       "message": "Cycle completed; equity 9545.4605"
     },
@@ -3192,10 +3196,6 @@
     {
       "time": "2026-12-20T14:18:47+00:00",
       "message": "Cycle completed; equity 9938.0146"
-    },
-    {
-      "time": "2026-12-20T07:58:14+00:00",
-      "message": "Cycle completed; equity 9924.2752"
     }
   ],
   "equity_curve": [
@@ -4438,14 +4438,18 @@
     {
       "time": "2026-12-30T15:17:51+00:00",
       "equity": 9545.4605
+    },
+    {
+      "time": "2026-12-30T21:28:52+00:00",
+      "equity": 9517.5264
     }
   ],
-  "last_run": "2026-12-30T15:17:51+00:00",
-  "last_market_data": "2026-12-30T15:17:50+00:00",
+  "last_run": "2026-12-30T21:28:52+00:00",
+  "last_market_data": "2026-12-30T21:28:51+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-30",
   "day_start_equity": 9626.8156,
   "halted": false,
-  "run_count": 310
+  "run_count": 311
 }
