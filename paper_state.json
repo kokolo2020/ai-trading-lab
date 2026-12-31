@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 7566.34216934034,
-  "equity": 9455.5612,
+  "equity": 9430.0476,
   "realized_pnl": -539.7072120996601,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.7472655485714286,
       "take": 0.7146437628571429,
       "fill_type": "SIMULATED",
-      "mark": 0.73676,
-      "unrealized_pnl": -4.7316
+      "mark": 0.74668,
+      "unrealized_pnl": -30.2452
     }
   ],
   "trades": [
@@ -2967,6 +2967,10 @@
   ],
   "events": [
     {
+      "time": "2026-12-31T22:27:23+00:00",
+      "message": "Cycle completed; equity 9430.0476"
+    },
+    {
       "time": "2026-12-31T16:53:37+00:00",
       "message": "Cycle completed; equity 9455.5612"
     },
@@ -3280,10 +3284,6 @@
     },
     {
       "time": "2026-12-22T11:18:43+00:00",
-      "message": "Cycle completed; equity 9962.6692"
-    },
-    {
-      "time": "2026-12-22T03:58:32+00:00",
       "message": "Cycle completed; equity 9962.6692"
     }
   ],
@@ -4543,14 +4543,18 @@
     {
       "time": "2026-12-31T16:53:37+00:00",
       "equity": 9455.5612
+    },
+    {
+      "time": "2026-12-31T22:27:23+00:00",
+      "equity": 9430.0476
     }
   ],
-  "last_run": "2026-12-31T16:53:37+00:00",
-  "last_market_data": "2026-12-31T16:53:34+00:00",
+  "last_run": "2026-12-31T22:27:23+00:00",
+  "last_market_data": "2026-12-31T22:27:22+00:00",
   "status": "RUNNING",
   "error": null,
   "day": "2026-12-31",
   "day_start_equity": 9517.5264,
   "halted": false,
-  "run_count": 314
+  "run_count": 315
 }
