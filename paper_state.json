@@ -3,7 +3,7 @@
   "mode": "PAPER",
   "initial_equity": 10000,
   "cash": 7566.34216934034,
-  "equity": 9430.0476,
+  "equity": 9435.8602,
   "realized_pnl": -539.7072120996601,
   "positions": [
     {
@@ -19,8 +19,8 @@
       "stop": 0.7472655485714286,
       "take": 0.7146437628571429,
       "fill_type": "SIMULATED",
-      "mark": 0.74668,
-      "unrealized_pnl": -30.2452
+      "mark": 0.74442,
+      "unrealized_pnl": -24.4326
     }
   ],
   "trades": [
@@ -2967,6 +2967,10 @@
   ],
   "events": [
     {
+      "time": "2027-01-01T03:04:21+00:00",
+      "message": "Cycle completed; equity 9435.8602"
+    },
+    {
       "time": "2026-12-31T22:27:23+00:00",
       "message": "Cycle completed; equity 9430.0476"
     },
@@ -3281,10 +3285,6 @@
     {
       "time": "2026-12-22T18:03:06+00:00",
       "message": "SIM OPEN SHORT SOL-USDT notional 1992.53"
-    },
-    {
-      "time": "2026-12-22T11:18:43+00:00",
-      "message": "Cycle completed; equity 9962.6692"
     }
   ],
   "equity_curve": [
@@ -4547,14 +4547,18 @@
     {
       "time": "2026-12-31T22:27:23+00:00",
       "equity": 9430.0476
+    },
+    {
+      "time": "2027-01-01T03:04:21+00:00",
+      "equity": 9435.8602
     }
   ],
-  "last_run": "2026-12-31T22:27:23+00:00",
-  "last_market_data": "2026-12-31T22:27:22+00:00",
+  "last_run": "2027-01-01T03:04:21+00:00",
+  "last_market_data": "2027-01-01T03:04:21+00:00",
   "status": "RUNNING",
   "error": null,
-  "day": "2026-12-31",
-  "day_start_equity": 9517.5264,
+  "day": "2027-01-01",
+  "day_start_equity": 9430.0476,
   "halted": false,
-  "run_count": 315
+  "run_count": 316
 }
